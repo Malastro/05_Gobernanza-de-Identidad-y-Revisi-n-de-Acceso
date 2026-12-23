@@ -1,5 +1,11 @@
 # 05_Gobernanza de Identidad y Revisión de Acceso: Mirador de Montepinar S.L. · Operación «Control de Accesos»
 
+## Resumen
+
+- **Problema:** Nadie sabía con certeza quién debía conservar cada acceso.
+- **Solución:** Script de PowerShell que compara las asignaciones actuales con una matriz de accesos esperados y genera informes CSV.
+- **Resultado:** De 24 asignaciones revisadas, detectó 10 no esperadas. Dos de ellas pertenecían a una cuenta inactiva.
+- **Límites:** Simulación local con datos ficticios. No se conecta a Active Directory ni a Entra ID, y no retira permisos.
 
 ## 1. Descripción del proyecto
 
